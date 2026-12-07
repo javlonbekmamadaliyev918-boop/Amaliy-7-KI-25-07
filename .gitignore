@@ -1,0 +1,17 @@
+*.exe
+*.dll
+*.o
+*.obj
+Makefile
+Makefile.*
+build*/
+release/
+debug/
+platforms/
+styles/
+imageformats/
+iconengines/
+generic/
+networkinformation/
+tls/
+.qmake.stash
